@@ -1,0 +1,9 @@
+PUBLIC LEDGER (amounts/recipients hidden):
+  {'id': '318004ef01633dff', 'payer': 'logistics-co', 'commitment': '93d777228e89d4b8...'}
+  {'id': '01bacde8e5ae23e8', 'payer': 'logistics-co', 'commitment': 'd58fb1dfe7d06bb5...'}
+  {'id': 'cee54423abf54a39', 'payer': 'logistics-co', 'commitment': 'bc7c929a88ffaf62...'}
+AUDIT one payment with viewing key:
+  {"id": "318004ef01633dff", "payee": "driver-wang", "amount": 850, "salt": "74b6f754ef9040cf4588fe1b7574ec99", "memo": "route Wuhan-Hanyang"}
+ audit ok: True
+ wrong amount rejected: True
+chain valid: True payments: 3
